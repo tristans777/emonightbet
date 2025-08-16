@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Emo Night Betting</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: #fff;
+      padding: 20px;
+    }
+    .card {
+      background: #222;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .odds {
+      font-size: 2em;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .probability {
+      color: #4CAF50;
+      font-weight: bold;
+    }
+    .bet-slip input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      margin-bottom: 15px;
+      border-radius: 4px;
+      border: none;
+      font-size: 1em;
+    }
+    .bet-slip button {
+      width: 100%;
+      padding: 15px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 6px;
+      background: #4CAF50;
+      color: #fff;
+      cursor: pointer;
+    }
+    .bet-slip button:hover {
+      background: #45a049;
+    }
+    .note {
+      margin-top: 10px;
+      color: #f55;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Emo Night Betting</h1>
+
+  <div class="card">
+    <h2>Tyson to throw up at Emo Night</h2>
+    <div class="odds">Odds: -650</div>
+    <div class="probability">Implied Probability: 86.7%</div>
+    <p>Market sentiment: Very likely</p>
+  </div>
+
+  <div class="card bet-slip">
+    <h2>Bet Slip</h2>
+    <label for="stake">Stake ($):</label>
+    <input type="number" id="stake" value="10000">
+
+    <p>Potential Return: $11538.46</p>
+    <p>Potential Profit: $1538.46</p>
+
+    <button onclick="placeBet()">Place Bet</button>
+    <div class="note">Its actually free money chat</div>
+  </div>
+
+  <script>
+    function placeBet() {
+      alert("Bet placed");
+    }
+  </script>
+</body>
+</html>
